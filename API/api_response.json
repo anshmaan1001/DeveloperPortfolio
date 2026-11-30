@@ -1,0 +1,7 @@
+{
+  "_note": "Example response only. Run api_client.py to fetch a fresh response.",
+  "userId": 1,
+  "id": 1,
+  "title": "Example title",
+  "body": "Sample placeholder content, not a live API capture."
+}
